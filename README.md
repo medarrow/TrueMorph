@@ -24,6 +24,7 @@ Real characters aren't changed, because their choices are already valid. NPC mod
 - WoW 1.12.1 build 5875. The function addresses are hard-coded for this build.
 - A DLL loader that reads `dlls.txt`, such as [VanillaFixes](https://github.com/hannesmann/vanillafixes) or your server's launcher.
 - [VanillaHelpers](https://github.com/isfir/VanillaHelpers) to do the race morph itself. TrueMorph only fixes how the morph looks.
+- Optional: [VanillaHelpersHelper](https://github.com/medarrow/VanillaHelpersHelper), an addon with a window and `/vhh` slash commands for race morphs, a true Orb of Deception, and `/vhh look` for TrueMorph's looks.
 
 ## Install
 
@@ -48,6 +49,8 @@ SetUnitCustomization("player")                -- back to the automatic look
 ```
 
 Choices are kept in memory for the session, per character, until cleared.
+
+To do this without Lua, [VanillaHelpersHelper](https://github.com/medarrow/VanillaHelpersHelper) has `/vhh race goblin female`, then `/vhh look 2 - 5 1` (`-` keeps a value, `/vhh look ?` lists how many of each the race has, `/vhh look` clears).
 
 ## Building
 
