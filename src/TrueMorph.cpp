@@ -11,8 +11,8 @@
 //     CharacterFacialHairStyles.dbc read through the client's own MPQ files.
 // Real characters are untouched: their choices are already valid.
 //
-// Offsets are for the 1.12.1 (5875) client used by Turtle-based servers; several come from VanillaHelpers
-// (https://github.com/isfir/VanillaHelpers, LGPL-3.0). This file is LGPL-3.0 as well.
+// Offsets are for the 1.12.1 (5875) client used by Turtle-based servers; several were found by
+// VanillaHelpers (https://github.com/isfir/VanillaHelpers). MIT license, see LICENSE.
 
 #include <windows.h>
 #include <cstdint>
