@@ -6,7 +6,7 @@ When you morph into another race with [VanillaHelpers](https://github.com/isfir/
 
 | Without TrueMorph | With TrueMorph |
 |---|---|
-| White skin, missing hair, missing goblin heads | Real skin, hair and head for the morphed race, in your own gear |
+| Wrong skin, missing hair, missing goblin heads | Correct skin, hair and head for the morphed race, in your own gear |
 
 ## How it works
 
